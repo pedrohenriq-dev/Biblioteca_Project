@@ -17,8 +17,3 @@ listas, arrays, matriz, LocalDate e herança/polimorfismo.
 1. Tenha o JDK 17 (ou superior) instalado
 2. Clone o repositório: `git clone <url-do-repositorio>`
 3. Abra o projeto na IDE e execute a classe `Main`
-
-## Progresso
-- [x] Etapa 1: Base
-- [x] Etapa 2: Regras
-- [ ] Etapa 3: Datas
